@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #faf8f5;
+    color: #1a1a1a;
+  }
+
+  /* Dezente helle Scrollbar passend zum elaboratum-Look */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f0ede8;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d4cfc8;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e8503a;
+  }
+}
