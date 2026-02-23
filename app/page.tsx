@@ -8,7 +8,7 @@ import { TeamOverview } from '@/components/TeamOverview'
 import { getWeekDays, formatDate, getWeekNumber } from '@/lib/utils'
 
 // ── Konfiguration ─────────────────────────────────────────────────────────────
-export const TEAM_MEMBERS = ['Joachim', 'Jasper', 'Karolin', 'Dirk', 'Ahad', 'Paul', 'Ann-Kristin', 'Erik', 'Paulina', 'André']
+const TEAM_MEMBERS = ['Joachim', 'Jasper', 'Karolin', 'Dirk', 'Ahad', 'Paul', 'Ann-Kristin', 'Erik', 'Paulina', 'André']
 const STORAGE_KEY = 'office-planner-name'
 // ─────────────────────────────────────────────────────────────────────────────
 
